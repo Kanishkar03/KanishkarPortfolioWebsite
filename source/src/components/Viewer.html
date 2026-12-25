@@ -1,0 +1,36 @@
+<svg style="display:none" aria-hidden="true"><symbol viewBox="0 0 24 24" id="i-layers" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol>
+<symbol viewBox="0 0 24 24" id="i-plus" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14" />
+  <path d="M12 5v14" /></symbol>
+<symbol viewBox="0 0 24 24" id="i-minus" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14" /></symbol>
+<symbol viewBox="0 0 24 24" id="i-pause" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="14" y="3" width="5" height="18" rx="1" />
+  <rect x="5" y="3" width="5" height="18" rx="1" /></symbol>
+<symbol viewBox="0 0 24 24" id="i-rotate-ccw" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" /></symbol>
+<symbol viewBox="0 0 24 24" id="i-rotate-3d" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m15.194 13.707 3.814 1.86-1.86 3.814" />
+  <path d="M16.472 7.528A5 10 0 1 0 13 21.798" />
+  <path d="M21.798 11A10 5 0 1 0 19 15.57" /></symbol>
+<symbol viewBox="0 0 24 24" id="i-maximize" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M8 3H5a2 2 0 0 0-2 2v3" />
+  <path d="M21 8V5a2 2 0 0 0-2-2h-3" />
+  <path d="M3 16v3a2 2 0 0 0 2 2h3" />
+  <path d="M16 21h3a2 2 0 0 0 2-2v-3" /></symbol>
+<symbol viewBox="0 0 24 24" id="i-minimize" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M8 3v3a2 2 0 0 1-2 2H3" />
+  <path d="M21 8h-3a2 2 0 0 1-2-2V3" />
+  <path d="M3 16h3a2 2 0 0 1 2 2v3" />
+  <path d="M16 21v-3a2 2 0 0 1 2-2h3" /></symbol></svg>
+<div class="viewer">
+      <div class="stage loading">
+        <div class="shimmer">Preparing model…</div>
+        <div class="viewport" tabindex="0" role="group" aria-label="Headphone model. Drag or use arrow keys to rotate, plus and minus to zoom, and Home to reset."></div>
+        <button class="full" aria-label="Expand viewer" title="Expand viewer"><svg class="ic" aria-hidden="true"><use href="#i-maximize"/></svg></button>
+        <div class="zoom"><button id="enlarge" aria-label="Zoom in"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button><button id="shrink" aria-label="Zoom out"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button></div>
+        <small>Drag to rotate</small>
+      </div>
+      <div class="choices">
+        <div id="finishes"><button style="--c:#393a40" aria-label="Graphite" title="Graphite" aria-pressed="true"></button><button style="--c:#e7d9c3" title="Sand" aria-label="Sand" aria-pressed="false"></button><button style="--c:#40578e" title="Midnight blue" aria-label="Midnight blue" aria-pressed="false"></button></div>
+        <div class="control"><button id="spin" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-rotate-3d"/></svg> Spin</button><button id="explode" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg> Explode</button><button id="restore" title="Reset model" aria-label="Reset model"><svg class="ic" aria-hidden="true"><use href="#i-rotate-ccw"/></svg></button></div>
+      </div>
+      <div class="ar"></div>
+    </div>
+    

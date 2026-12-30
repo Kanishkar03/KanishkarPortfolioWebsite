@@ -46,7 +46,7 @@
   display: none;
 }
 .project {
-  flex: 0 0 min(40vw, 700px);
+  flex: 0 0 clamp(280px, 28vw, 430px);
   text-align: left;
   scroll-snap-align: start;
   border-radius: 24px;
@@ -85,6 +85,14 @@
   object-fit: cover;
   position: absolute;
   transition: scale 0.8s cubic-bezier(0.2, 0.7, 0.25, 1);
+}
+.skyline .picture {
+  background: #1b2a46;
+}
+.skyline .picture img,
+.skyline-preview img {
+  object-fit: contain;
+  object-position: center;
 }
 .project:hover img {
   scale: 1.045;
@@ -535,7 +543,7 @@ dialog::backdrop {
     padding-bottom: 0;
   }
   .project {
-    flex-basis: 76vw;
+    flex-basis: calc(100vw - (var(--padding) * 2) - 24px);
   }
   .track {
     margin-top: 15px;
@@ -630,9 +638,17 @@ dialog::backdrop {
   .heading {
     align-items: flex-end;
     gap: 4px;
+    width: 100%;
+  }
+  .heading > div:first-child {
+    width: 100%;
+  }
+  .heading .arrows {
+    display: none;
   }
   .heading h2 {
-    font-size: 8.5vw;
+    font-size: clamp(2.25rem, 9.5vw, 3.35rem);
+    white-space: nowrap;
   }
   .arrows .circle {
     width: 35px;

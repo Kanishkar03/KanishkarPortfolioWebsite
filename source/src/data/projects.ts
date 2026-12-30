@@ -1,5 +1,15 @@
 export const projects = [
   {
+    id: 'skyline',
+    name: 'Skyline Intercept',
+    image: 'skyline-intercept.png',
+    category: 'Browser-based combat game',
+    tags: ['TypeScript', 'React', 'HTML5 Canvas', 'Tailwind CSS', 'Vite', 'Web Audio API'],
+    text: 'A 2D aerial combat game built around momentum-based flight physics, AI-powered enemies, 12 missions, three playable fighter jets, and local multiplayer. The game combines real-time collision detection, weapon systems, dynamic visual effects, and cinematic weather in a modular game engine.',
+    note: 'Key features include AI-driven aerial combat, co-op missions, dynamic weather, aircraft customization and upgrades, flight replay, and progression systems.',
+    link: 'https://skylineintercept.netlify.app/',
+  },
+  {
     id: 'nexus',
     name: 'NexusERP',
     image: 'nexus.png',

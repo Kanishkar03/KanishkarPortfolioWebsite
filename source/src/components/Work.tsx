@@ -66,6 +66,17 @@ function Studio({ paused }: { paused: boolean }) {
 }
 function Sample({ id, paused }: { id: Project['id']; paused: boolean }) {
   const [step, go] = useState(0)
+  if (id === 'skyline')
+    return (
+      <div className="sample skyline-preview">
+        <img src="./images/skyline-intercept.png" alt="Skyline Intercept game menu" />
+        <div className="skyline-stats">
+          <span><strong>12</strong>Missions</span>
+          <span><strong>3</strong>Fighter jets</span>
+          <span><strong>2P</strong>Local multiplayer</span>
+        </div>
+      </div>
+    )
   if (id === 'sony') return <Studio paused={paused} />
   if (id === 'nexus')
     return (

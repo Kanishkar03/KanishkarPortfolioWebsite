@@ -395,6 +395,36 @@ dialog::backdrop {
 .sample .filters {
   margin: 0 0 21px;
 }
+.skyline-preview {
+  padding: 14px;
+}
+.skyline-preview img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.skyline-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+.skyline-stats span {
+  color: var(--soft);
+  font-size: 0.78rem;
+  text-align: center;
+  background: var(--panel);
+  border-radius: 10px;
+  padding: 10px 5px;
+}
+.skyline-stats strong {
+  display: block;
+  color: var(--accent);
+  font-size: 1.35rem;
+  line-height: 1.1;
+}
 .sample .filters button {
   font-size: 0.82rem;
   padding: 10px 14px;
